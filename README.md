@@ -49,4 +49,4 @@
 
 ## 📊 Estadísticas
 
-![Racha de contribuciones de Marco A. Ruiz](https://streak-stats.demolab.com/?user=marcoRuiz00&theme=default&hide_border=true&locale=es)
+![Racha de contribuciones de Marco A. Ruiz](https://streak-stats.demolab.com/?user=marcoRuiz00&theme=default&hide_border=true&locale=es&mode=weekly)
