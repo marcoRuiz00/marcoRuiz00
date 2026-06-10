@@ -49,4 +49,4 @@
 
 ## 📊 Estadísticas
 
-![Estadísticas de GitHub de Marco A. Ruiz](https://github-readme-stats.vercel.app/api?username=marcoRuiz00&show_icons=true&theme=default)
+![Racha de contribuciones de Marco A. Ruiz](https://streak-stats.demolab.com/?user=marcoRuiz00&theme=default&hide_border=true&locale=es)
